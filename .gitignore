@@ -40,6 +40,7 @@ frontend/public/ort/
 # Exclude the insecure prototype and its exposed Firebase configuration.
 Legacy files/
 agent-prompt-pre-deployment-optimization.md
+AI-agent-build-prompt.md
 
 # Exclude the long local build log. The public GitHub page is README.md.
 README.local.md
