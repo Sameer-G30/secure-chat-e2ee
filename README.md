@@ -11,7 +11,7 @@ Secure Chat is a real-time 1:1 messenger. The server stores and relays ciphertex
   <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
 </p>
 
-![Conversation](./assets/Dashboard.png)
+![Dashboard](./assets/Dashboard.png)
 
 ## Table of Contents
 
